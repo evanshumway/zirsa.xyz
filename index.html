@@ -5,20 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>zirsa.xyz</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="/images/favicon.ico">
 </head>
 
 <body>
     <header>
-        <a href="/"><h1 id="heroHeader">zirsa.xyz</h1></a>
+        <a href="#" onclick="playMusic()"><h1 id="heroHeader">zirsa.xyz</h1></a>
 
         <nav>
-            <a href="https://www.youtube.com/@EvanZirsa" target="_blank"><img src="images/youtube.png"></a>
-            <a href="https://www.twitch.tv/z_irsa" target="_blank"><img src="images/twitch.png"></a>
-            <a href="https://steamcommunity.com/id/zirsa/" target="_blank"><img src="images/steam.png"></a>
+            <a href="https://www.youtube.com/@EvanZirsa" target="_blank"><img src="images/youtube.png" class="spin"></a>
+            <a href="https://www.twitch.tv/z_irsa" target="_blank"><img src="images/twitch.png" class="spin"></a>
+            <a href="https://steamcommunity.com/id/zirsa/" target="_blank"><img src="images/steam.png" class="spin"></a>
+            <a href="#" onclick="alert('Discord: @z_irsa')"><img src="images/discord.png" class="spin"></a>
         </nav>
     </header>
-</body>
 
-<script src="js/script.js"></script>
+    <audio id="bgMusic">
+        <source src="/audio/mlg-song.mp3">
+    </audio>
+
+    <script src="js/script.js"></script>
+</body>
 
 </html>
