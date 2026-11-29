@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    background-color: lightskyblue;
+    font-family: Verdana !important;
+
+    header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        margin: 450px auto;
+        line-height: 1.5;
+        background-color: lightblue;
+        border: 4px dotted yellow;
+        width: 700px;
+        height: 300px;
+
+        a {
+            text-decoration: none;
+        }
+
+        h1 {
+            font-size: 100px;
+            color: blue;
+            letter-spacing: 5px;
+            margin: -25px 0px 0px 0px;
+            text-decoration: underline dotted;
+            text-decoration-color: darkblue;
+            cursor: pointer;
+        }
+
+        nav {
+            a {
+                margin: 0px 5px;
+                img {
+                    height: 64px;
+                    width: 64px;
+                }
+            }
+        }
+    }
+}
